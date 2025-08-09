@@ -1,1 +1,2 @@
-print ('Hello, it's me!')
+print("Hello, it's me!")
+print("абвгд")
